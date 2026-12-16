@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.deps/
+*.class
+.env
+.env.*
+python/data/
+/target/
+/.idea/
+*.iml
