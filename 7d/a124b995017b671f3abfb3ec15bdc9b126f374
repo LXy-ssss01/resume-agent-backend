@@ -1,0 +1,30 @@
+python/app/project_notes.py
+  s_bcaa1e23152aa7::t_8ac2e480c91b9a 96
+  s_bcaa1e23152aa7::t_e1d46aebc65f6b 110-115,122-128
+  s_bcaa1e23152aa7::t_4b6b77f41cc102 65-70,77-82
+  s_bcaa1e23152aa7::t_1216c2c4510790 42-48
+  s_bcaa1e23152aa7::t_10e9295f3c463f 135-143
+  s_bcaa1e23152aa7::t_f16901e6a086f3 29-35
+  s_bcaa1e23152aa7::t_5f3e9c28dc2599 103,149-167,332-341,344
+  s_bcaa1e23152aa7::t_9661afcc5e02d7 182-195,316-317
+  s_bcaa1e23152aa7::t_2a37df0d481878 89,168-181,327
+  s_bcaa1e23152aa7::t_e74635df9ad130 196-261
+python/app/main.py
+  s_bcaa1e23152aa7::t_bc45bf37ec22cd 29-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7da124b995017b671f3abfb3ec15bdc9b126f374",
+  "prompts": {},
+  "sessions": {
+    "s_bcaa1e23152aa7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cb3-808f-70b1-a94a-8faf9b0924cb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "畅畅 <changchang@tsign.cn>"
+    }
+  }
+}
