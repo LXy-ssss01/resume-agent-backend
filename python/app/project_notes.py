@@ -259,6 +259,25 @@ NOTES.extend([
   }
 ])
 
+NOTES.extend([
+  {
+    "id": "personal-stress-relief",
+    "topics": [
+      "排解压力",
+      "缓解压力",
+      "紧张",
+      "焦虑",
+      "放松心情",
+      "减压",
+      "个人爱好",
+      "动画片",
+      "喜羊羊与灰太狼",
+      "散步"
+    ],
+    "text": "刘芯妍排解压力、缓解紧张或焦虑心情的方式是看动画片，尤其喜欢《喜羊羊与灰太狼》，或者去人少的景点溜达、散步。"
+  }
+])
+
 @lru_cache(maxsize=1)
 def embedding():
     return TextEmbedding(model_name=MODEL)
