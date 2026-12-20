@@ -1,0 +1,19 @@
+python/app/project_notes.py
+  s_bcaa1e23152aa7::t_2db1644383c503 262-280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d415e700a27177c03efd464aa820b81a2516a2e3",
+  "prompts": {},
+  "sessions": {
+    "s_bcaa1e23152aa7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cb3-808f-70b1-a94a-8faf9b0924cb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "畅畅 <changchang@tsign.cn>"
+    }
+  }
+}
